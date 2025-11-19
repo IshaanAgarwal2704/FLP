@@ -1,0 +1,6 @@
+tensorflow>=2.12,<2.14
+flwr>=1.5
+numpy
+pandas
+matplotlib
+scikit-learn
